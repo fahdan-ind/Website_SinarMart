@@ -288,18 +288,7 @@ Contoh tampilan:
 
 ---
 
-## 10. Presentasi
-
-File presentasi tersedia dalam dua format:
-
-- [`docs/Presentasi_Sinar_Mart.pptx`](docs/Presentasi_Sinar_Mart.pptx) — dapat diedit dengan PowerPoint.
-- [`docs/Presentasi_Sinar_Mart.pdf`](docs/Presentasi_Sinar_Mart.pdf) — siap ditampilkan tanpa perlu aplikasi Office.
-
-Berisi latar belakang, tujuan, use case, arsitektur, alur bisnis, demo aplikasi, pengujian, dan kesimpulan (12 slide).
-
----
-
-## 11. Catatan Pengembangan
+## 10. Catatan Pengembangan
 
 - Model `Pengguna` memetakan tabel `pengguna` dan kolom `password_hash`, sehingga tidak memakai tabel `users` bawaan Laravel.
 - Skema database **tidak dibuat ulang** dengan migration; aplikasi memakai skema `sinar_mart` yang sudah ada. Perubahan tambahan untuk portal pemasok ada di `database/sql/2026_12_04_portal_pemasok.sql`.
