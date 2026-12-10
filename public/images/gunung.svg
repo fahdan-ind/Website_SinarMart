@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Pemandangan gunung saat senja">
+  <defs>
+    <linearGradient id="langit" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#12082e"/>
+      <stop offset="32%" stop-color="#3a2199"/>
+      <stop offset="60%" stop-color="#552ec9"/>
+      <stop offset="82%" stop-color="#8a2fb4"/>
+      <stop offset="100%" stop-color="#f61b9a"/>
+    </linearGradient>
+    <radialGradient id="matahari" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fddd32" stop-opacity="0.95"/>
+      <stop offset="45%" stop-color="#fddd32" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#fddd32" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="kabut" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#207cfc" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#207cfc" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#f61b9a" stop-opacity="0.30"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#langit)"/>
+
+  <!-- bintang -->
+  <g fill="#ffffff">
+    <circle cx="150" cy="90" r="2.2" opacity=".55"/>
+    <circle cx="300" cy="150" r="1.6" opacity=".45"/>
+    <circle cx="470" cy="70" r="2" opacity=".5"/>
+    <circle cx="620" cy="180" r="1.5" opacity=".4"/>
+    <circle cx="760" cy="95" r="2.4" opacity=".55"/>
+    <circle cx="960" cy="60" r="1.7" opacity=".45"/>
+    <circle cx="1090" cy="140" r="2" opacity=".5"/>
+    <circle cx="1320" cy="80" r="2.2" opacity=".5"/>
+    <circle cx="1450" cy="170" r="1.6" opacity=".4"/>
+    <circle cx="210" cy="230" r="1.4" opacity=".35"/>
+    <circle cx="1240" cy="220" r="1.5" opacity=".35"/>
+  </g>
+
+  <!-- matahari -->
+  <circle cx="1170" cy="250" r="260" fill="url(#matahari)"/>
+  <circle cx="1170" cy="250" r="84" fill="#fddd32"/>
+  <circle cx="1170" cy="250" r="62" fill="#ffe873" opacity=".75"/>
+  <ellipse cx="800" cy="610" rx="820" ry="140" fill="#f61b9a" opacity=".14"/>
+
+  <!-- gunung jauh -->
+  <path d="M0 585 L140 470 L250 545 L400 395 L520 500 L650 360 L800 505 L950 400 L1100 520 L1230 430 L1380 545 L1500 470 L1600 520 L1600 900 L0 900 Z" fill="#3b2a93"/>
+  <path d="M650 360 L678 388 L663 384 L654 400 L642 384 L624 388 Z" fill="#ffffff" opacity=".78"/>
+  <path d="M400 395 L426 421 L412 417 L404 431 L392 417 L376 421 Z" fill="#ffffff" opacity=".70"/>
+  <path d="M1230 430 L1256 456 L1242 452 L1233 466 L1222 452 L1206 456 Z" fill="#ffffff" opacity=".70"/>
+  <path d="M140 470 L162 492 L149 489 L142 501 L132 489 L119 492 Z" fill="#ffffff" opacity=".55"/>
+
+  <!-- gunung tengah -->
+  <path d="M0 690 L180 560 L330 650 L520 500 L700 640 L880 545 L1060 660 L1240 555 L1400 665 L1520 595 L1600 650 L1600 900 L0 900 Z" fill="#2a1768"/>
+  <path d="M520 500 L552 532 L537 528 L528 544 L515 528 L500 532 Z" fill="#efeaff" opacity=".92"/>
+  <path d="M880 545 L908 573 L894 569 L885 584 L873 569 L858 573 Z" fill="#efeaff" opacity=".82"/>
+  <path d="M1240 555 L1268 583 L1254 579 L1245 594 L1233 579 L1218 583 Z" fill="#efeaff" opacity=".82"/>
+  <path d="M180 560 L204 584 L192 580 L184 593 L173 580 L160 584 Z" fill="#efeaff" opacity=".70"/>
+
+  <!-- gunung dekat -->
+  <path d="M0 800 L200 690 L360 770 L560 640 L760 775 L980 675 L1200 790 L1380 700 L1600 790 L1600 900 L0 900 Z" fill="#170b3c"/>
+  <path d="M560 640 L588 668 L574 664 L565 679 L553 664 L538 668 Z" fill="#cfc6f5" opacity=".55"/>
+
+  <!-- kabut -->
+  <rect x="0" y="640" width="1600" height="260" fill="url(#kabut)"/>
+</svg>
